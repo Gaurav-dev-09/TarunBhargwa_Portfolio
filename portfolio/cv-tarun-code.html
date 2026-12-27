@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarun Bhargava - Game Designer Resume</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* --- RESUME SYSTEM DESIGN --- */
+
+        :root {
+            --bg-dark-navy: #102a43;
+            --accent-gold: #e5b83b;
+            --text-light: #f8fafc;
+            --text-muted-light: #cbd5e1;
+            --text-dark: #1e293b;
+            --text-muted-dark: #475569;
+            --progress-track: #243b53;
+            --badge-bg: #fef3c7;
+            --badge-text: #b45309;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f1f5f9;
+            font-family: 'Outfit', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 0;
+        }
+
+        /* Resume A4 Container */
+        .resume-container {
+            width: 950px;
+            min-height: 1340px;
+            background-color: #ffffff;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+            display: flex;
+            overflow: hidden;
+        }
+
+        /* --- SIDEBAR --- */
+        .sidebar {
+            width: 33%;
+            background-color: var(--bg-dark-navy);
+            color: var(--text-light);
+            padding: 50px 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        /* Initial Circular Badge */
+        .avatar-container {
+            display: flex;
+            justify-content: flex-start;
+            padding-left: 10px;
+            margin-bottom: 10px;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            background-color: var(--accent-gold);
+            color: var(--bg-dark-navy);
+            font-size: 42px;
+            font-weight: 700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            letter-spacing: 1px;
+        }
+
+        /* Sidebar Section Headers */
+        .sidebar-title {
+            color: var(--accent-gold);
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--accent-gold);
+        }
+
+        /* Contact Info list */
+        .contact-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact-list li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .contact-list .icon {
+            width: 16px;
+            height: 16px;
+            color: var(--text-muted-light);
+            flex-shrink: 0;
+        }
+
+        .contact-text {
+            font-size: 13px;
+            color: var(--text-muted-light);
+            word-break: break-all;
+        }
+
+        /* Education Section */
+        .education-item {
+            margin-bottom: 20px;
+        }
+
+        .education-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .education-date {
+            display: block;
+            color: var(--accent-gold);
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .education-degree {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-light);
+            margin-bottom: 2px;
+        }
+
+        .education-school {
+            font-size: 13px;
+            color: var(--text-muted-light);
+        }
+
+        .education-detail {
+            font-size: 12px;
+            color: var(--text-muted-light);
+            opacity: 0.8;
+        }
+
+        /* Core Skills */
+        .skill-item {
+            margin-bottom: 18px;
+        }
+
+        .skill-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .skill-label {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 6px;
+            color: var(--text-light);
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 7px;
+            background-color: var(--progress-track);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background-color: var(--accent-gold);
+            border-radius: 4px;
+        }
+
+        /* Soft Skills Badges */
+        .soft-skills-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .soft-skill-badge {
+            font-size: 12px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: var(--text-muted-light);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+
+        /* --- MAIN CONTENT --- */
+        .main-content {
+            width: 67%;
+            background-color: #ffffff;
+            padding: 60px 45px;
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+        }
+
+        /* Candidate Title / Header */
+        .main-header {
+            margin-bottom: 15px;
+        }
+
+        .candidate-name {
+            font-size: 52px;
+            font-weight: 800;
+            color: var(--bg-dark-navy);
+            line-height: 1.05;
+            text-transform: none;
+            letter-spacing: -0.5px;
+        }
+
+        .candidate-title {
+            display: block;
+            color: var(--accent-gold);
+            font-size: 20px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 10px;
+        }
+
+        /* Main Section Layout */
+        .main-section {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .section-title {
+            color: var(--bg-dark-navy);
+            font-size: 18px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .profile-text {
+            color: var(--text-muted-dark);
+            font-size: 14.5px;
+            line-height: 1.6;
+        }
+
+        /* Timeline Custom Component */
+        .timeline {
+            position: relative;
+            padding-left: 5px;
+        }
+
+        .timeline-item {
+            position: relative;
+            padding-left: 30px;
+            margin-bottom: 30px;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Vertical Timeline Line */
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 5px;
+            top: 20px; /* Starts right under the dot */
+            bottom: -35px; /* Extends past the content height */
+            width: 2px;
+            background-color: var(--accent-gold);
+            z-index: 0;
+        }
+
+        /* Timeline Dot */
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 4px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #ffffff;
+            border: 3px solid var(--accent-gold);
+            z-index: 1;
+        }
+
+        /* Remove line for the last item */
+        .timeline-item.last-timeline-item::before {
+            display: none;
+        }
+
+        /* Timeline Header Info */
+        .timeline-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 4px;
+        }
+
+        .timeline-role {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--bg-dark-navy);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 3px 10px;
+            font-size: 10px;
+            font-weight: 700;
+            border-radius: 12px;
+            margin-left: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .badge-current {
+            background-color: var(--badge-bg);
+            color: var(--badge-text);
+        }
+
+        .badge-project {
+            background-color: var(--badge-bg);
+            color: var(--badge-text);
+        }
+
+        .timeline-company {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--bg-dark-navy);
+            margin-bottom: 8px;
+        }
+
+        .timeline-description {
+            font-size: 14px;
+            color: var(--text-muted-dark);
+            line-height: 1.55;
+        }
+
+        .timeline-bullets {
+            margin-top: 8px;
+            padding-left: 18px;
+            list-style-type: disc;
+        }
+
+        .timeline-bullets li {
+            font-size: 13.5px;
+            color: var(--text-muted-dark);
+            line-height: 1.5;
+            margin-bottom: 5px;
+        }
+
+        /* Corporate Highlight Cards */
+        .company-highlight-card {
+            background-color: #f8fafc;
+            border-left: 4px solid var(--accent-gold);
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .highlight-company-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--bg-dark-navy);
+            margin-bottom: 8px;
+        }
+
+        .highlight-company-desc {
+            font-size: 14px;
+            color: var(--text-muted-dark);
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        .highlight-company-partners {
+            font-size: 13.5px;
+            color: var(--text-muted-dark);
+            line-height: 1.5;
+            font-style: italic;
+        }
+
+
+        /* --- PRINT OPTIMIZATIONS --- */
+        @media print {
+            body {
+                background-color: #ffffff;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                width: 100%;
+                min-height: auto;
+            }
+            .soft-skill-badge {
+                background-color: #1e293b !important;
+                color: #f8fafc !important;
+                border: 1px solid #334155 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <!-- Avatar Badge -->
+            <div class="avatar-container">
+                <div class="avatar">TB</div>
+            </div>
+
+            <!-- Contact Info -->
+            <section class="sidebar-section">
+                <h2 class="sidebar-title">Contact Info</h2>
+                <ul class="contact-list">
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect>
+                            <path d="M22 6l-10 7L2 6"></path>
+                        </svg>
+                        <span class="contact-text">bhargavatarun557@gmail.com</span>
+                    </li>
+                    <li>
+                        <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span class="contact-text">New Delhi, India</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Education -->
+            <section class="sidebar-section">
+                <h2 class="sidebar-title">Education</h2>
+                <div class="education-item">
+                    <span class="education-date">Sept 2025 - Jan 2026</span>
+                    <h3 class="education-degree">Game Design Mentorship</h3>
+                    <p class="education-school">Insanity Crew LLP x imGameDesigner.com</p>
+                    <p class="education-detail">Mentored by Manik Sahu (AsasinoManik)</p>
+                </div>
+                <div class="education-item">
+                    <span class="education-date">Graduated 2023</span>
+                    <h3 class="education-degree">High School (10th Standard)</h3>
+                    <p class="education-school">Board Examinations</p>
+                </div>
+            </section>
+
+            <!-- Core Skills -->
+            <section class="sidebar-section">
+                <h2 class="sidebar-title">Core Skills</h2>
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>Game Design Document (GDD)</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>Unreal Engine</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 80%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>Level & Strategy Design</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>Adobe Photoshop & Canva</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%;"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>Microsoft Excel & PPT</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 90%;"></div>
+                    </div>
+                </div>
+                <!-- Feel free to add 2-3 more skills here when needed -->
+            </section>
+
+            <!-- Soft Skills -->
+            <section class="sidebar-section">
+                <h2 class="sidebar-title">Soft Skills</h2>
+                <div class="soft-skills-badges">
+                    <span class="soft-skill-badge">Pressure Handling</span>
+                    <span class="soft-skill-badge">Problem Solving</span>
+                    <span class="soft-skill-badge">Strategic Planning</span>
+                    <span class="soft-skill-badge">Team Coordination</span>
+                    <span class="soft-skill-badge">Leadership / Delegation</span>
+                </div>
+            </section>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="main-content">
+            <!-- Header section -->
+            <header class="main-header">
+                <h1 class="candidate-name">Tarun<br>Bhargava</h1>
+                <span class="candidate-title">Game Designer</span>
+            </header>
+
+            <!-- Professional Profile -->
+            <section class="main-section">
+                <h2 class="section-title">Professional Profile</h2>
+                <p class="profile-text">
+                    A creative and ambitious 19-year-old Game Designer with a keen eye for strategy and problem-solving. Currently seeking a <strong>Game Design Internship</strong> to leverage my skills in creating compelling core mechanics, thorough Game Design Documents (GDDs), and engaging player experiences. Known for remaining calm under high pressure and possessing strong leadership instincts to effectively coordinate with teams and drive projects to completion.
+                </p>
+            </section>
+
+            <!-- Experience -->
+            <section class="main-section">
+                <h2 class="section-title">Experience</h2>
+                <div class="timeline">
+                    <!-- Experience Entry 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Game Designer</h3>
+                            <span class="badge badge-current">Current</span>
+                        </div>
+                        <h4 class="timeline-company">Skull Soul's Interactive</h4>
+                        <p class="timeline-description">
+                            Currently working as a Game Designer, actively contributing to the studio's projects and collaborative efforts.
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li>Designing gameplay mechanics, levels, and comprehensive strategy systems.</li>
+                            <li>Collaborating with the team to brainstorm and implement creative solutions to design challenges.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Experience Entry 2 (New Position - End of Timeline Line) -->
+                    <div class="timeline-item last-timeline-item">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Quality Assurance (QA) Game Tester</h3>
+                            <span class="badge badge-current">Current</span>
+                        </div>
+                        <h4 class="timeline-company">Sun Technologies</h4>
+                        <p class="timeline-description">
+                            Currently working at Sun Technologies as a Quality Assurance (QA) Game Tester.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section class="main-section">
+                <h2 class="section-title">Projects</h2>
+                <div class="timeline">
+                    <!-- Project Entry 1 -->
+                    <div class="timeline-item last-timeline-item">
+                        <div class="timeline-header">
+                            <h3 class="timeline-role">Independent AI Game Project</h3>
+                            <span class="badge badge-project">Personal Project</span>
+                        </div>
+                        <h4 class="timeline-company">Solo Developer / Designer</h4>
+                        <p class="timeline-description">
+                            An independent project built from the ground up, heavily utilizing modern AI tools to accelerate development and enhance gameplay.
+                        </p>
+                        <ul class="timeline-bullets">
+                            <li>Conceptualized the core game loop, narrative structure, and overall strategic elements.</li>
+                            <li>Integrated AI technologies to generate assets, code logic, and design frameworks, demonstrating adaptability with cutting-edge industry tools.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Company Highlight: Sun Technologies -->
+            <section class="main-section">
+                <h2 class="section-title">Corporate Highlights</h2>
+                <div class="company-highlight-card">
+                    <h3 class="highlight-company-title">Sun Technologies</h3>
+                    <p class="highlight-company-desc">
+                        Sun Technologies is a highly reputable, US-based IT and gaming solutions enterprise. Operating globally in the gaming industry through its specialized divisions like <strong>Aavega Interactive</strong>, the company delivers top-tier Quality Assurance, engineering, and game development support. 
+                    </p>
+                    <p class="highlight-company-partners">
+                        Collaborating with major industry pioneers, their distinguished partner network includes names such as <strong>Take-Two Interactive</strong>, <strong>Avegant Studios</strong>, and <strong>Zynga</strong>.
+                    </p>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarun Bhargava | Game Designer</title>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- GSAP & Smooth Scroll -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.0.45/dist/lenis.min.js"></script>
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.28/build/spline-viewer.js"></script>
+
+</head>
+<body>
+
+    <!-- ===================== LOADER ===================== -->
+    <div id="loader">
+        <div class="loader-marquee-wrap">
+            <div class="loader-marquee">
+                <span>GAME DESIGNER</span><span class="dim">⬩</span>
+                <span>GAME TESTER</span><span class="dim">⬩</span>
+                <span>TOURNAMENT ORGANIZER</span><span class="dim">⬩</span>
+                <span>GAME DESIGNER</span><span class="dim">⬩</span>
+                <span>GAME TESTER</span><span class="dim">⬩</span>
+                <span>TOURNAMENT ORGANIZER</span><span class="dim">⬩</span>
+            </div>
+        </div>
+        <div class="loader-pill">
+            <span class="loader-label">LOADING</span>
+            <div class="loader-bar-wrap"><div class="loader-bar" id="loaderBar"></div></div>
+            <span class="loader-pct" id="loaderPct">0%</span>
+        </div>
+    </div>
+
+
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- ===================== SITE ===================== -->
+    <div id="site" style="opacity:0">
+
+        <!-- Sidebar Socials -->
+        <aside class="sidebar">
+            <a href="javascript:void(0)" onclick="copyDiscord(event)" class="sidebar-link" title="Copy Discord ID"><i class="fa-brands fa-discord"></i></a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhargavatarun557@gmail.com" target="_blank" class="sidebar-link" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/tarun-bhargava-532499383?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="sidebar-link" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </aside>
+
+        <!-- Tooltip/Toast for copy -->
+        <div class="copy-toast" id="copyToast">ID COPIED!</div>
+
+        <!-- Header -->
+        <header>
+            <a href="#" class="logo">tarun.bhargava</a>
+            <nav>
+                <a href="#about" class="nav-link">ABOUT</a>
+                <a href="#journey" class="nav-link">JOURNEY</a>
+                <a href="#study" class="nav-link">CERTIFICATIONS</a>
+                <a href="#projects" class="nav-link">PROJECTS</a>
+                <a href="#contact" class="nav-link">CONTACT</a>
+            </nav>
+        </header>
+
+
+        <main>
+
+            <!-- ===== HERO ===== -->
+            <section id="hero" class="hero-section">
+                <div class="hero-left">
+                    <p class="subhead">Hello! I'm</p>
+                    <h1 class="hero-name">TARUN<br>BHARGAVA</h1>
+                </div>
+                <div class="hero-right">
+                    <p class="subhead">A Creative</p>
+                    <div class="hero-scramble-wrap">
+                        <h2 class="hero-scramble" id="scrambleText">Game Designer</h2>
+                    </div>
+                </div>
+                <!-- Purple Orb -->
+                <div class="orb orb-hero"></div>
+
+                <!-- Spline Bot Restricted to Hero -->
+                <div class="globe-container" id="scrollGlobe">
+                    <spline-viewer url="https://prod.spline.design/Tlif0kuAxm603KYN/scene.splinecode"></spline-viewer>
+                </div>
+            </section>
+
+            <!-- ===== ABOUT ===== -->
+            <section id="about" class="about-section">
+                <div class="orb orb-about"></div>
+                
+                <div class="ph-badge-wrapper reveal-text">
+                    <div class="platform-orbit" id="platformOrbit">
+                        <div class="platform-center"><span class="platform-name" id="platformName">PC</span></div>
+                        <button type="button" class="platform-item" data-name="PC" aria-label="PC"><img src="platform_pc.png" alt="PC" draggable="false"></button>
+                        <button type="button" class="platform-item" data-name="Nintendo Switch" aria-label="Nintendo Switch"><img src="platform_switch.png" alt="Nintendo Switch" draggable="false"></button>
+                        <button type="button" class="platform-item" data-name="Xbox Series X" aria-label="Xbox Series X"><img src="platform_xbox_series_x.png" alt="Xbox Series X" draggable="false"></button>
+                        <button type="button" class="platform-item" data-name="Xbox Series S" aria-label="Xbox Series S"><img src="platform_xbox_series_s.png" alt="Xbox Series S" draggable="false"></button>
+                        <button type="button" class="platform-item" data-name="PlayStation 5" aria-label="PlayStation 5"><img src="platform_ps5.png" alt="PlayStation 5" draggable="false"></button>
+                    </div>
+                </div>
+
+                <div class="about-content-wrap reveal-text">
+                    <p class="section-tag">ABOUT ME</p>
+                    <p class="about-body">Hi, My Name is Tarun Bhargava, a 20-year-old <strong>Game Designer and Game Tester</strong> with a passion for video games and interactive experiences. I have hands-on experience in both Game Design and Quality Assurance, combining creativity with technical problem-solving. I enjoy designing engaging game concepts, mechanics, and worlds, while also testing games to identify bugs and improve gameplay quality. I'm always eager to learn, explore new ideas, and contribute to creating memorable gaming experiences.</p>
+                </div>
+            </section>
+
+            <!-- ===== MY JOURNEY ===== -->
+            <section id="journey" class="journey-section">
+                <div class="orb orb-journey" style="width: 400px; height: 400px; background: rgba(168,85,247,0.1); top: 20%; right: -5%; position: absolute; border-radius: 50%; filter: blur(80px); pointer-events: none; z-index: 0;"></div>
+                <div class="journey-wrap reveal-text">
+                    <p class="section-tag">THE TIMELINE</p>
+                    <h2 class="section-heading">MY<br><span class="accent">JOURNEY</span></h2>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>PLAYER</h4>
+                                <p>Participated in PUBG, BGMI, Indus, Fortnite, and Farlight 84 tournaments as a competitive player.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>TOURNAMENT ORGANIZER</h4>
+                                <p>Organized gaming tournaments of Scarfall 2.0 and PUBG.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>GAME TESTER</h4>
+                                <p>Worked as a Game Tester at Sun Technologies for 5 months, contributing to game testing and quality assurance.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <h4>GAME DESIGNER</h4>
+                                <p>Completed a 3-month Game Design internship at Skull Soul.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="journey-right reveal-text">
+                    <div class="console-wrapper">
+                        <i class="fa-solid fa-gamepad floating-console"></i>
+                        <div class="console-glow"></div>
+                    </div>
+                </div>
+                <div class="orb orb-hero" style="opacity: 0.1; right: 0; left: auto;"></div>
+            </section>
+
+            <!-- ===== MY STUDY ===== -->
+            <section id="study" class="cert-section">
+                <div class="orb orb-cert" style="width: 500px; height: 500px; background: rgba(168,85,247,0.08); bottom: 10%; left: -10%; position: absolute; border-radius: 50%; filter: blur(100px); pointer-events: none; z-index: 0;"></div>
+                <div class="cert-wrap reveal-text">
+                    <p class="section-tag">EDUCATION & JOURNEY</p>
+                    <h2 class="section-heading">MY<br><span class="accent">CERTIFICATIONS</span></h2>
+                    
+                                        <div class="cert-rows">
+                    <div class="cert-row">
+                        <div class="cert-media">
+                             <img src="Game Design course Certificate by Insanity Crew_page-0001.jpg" alt="Game Design Certificate" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/800x600/111/a855f7?text=Certificate+Missing'">
+                        </div>
+                        <div class="cert-info">
+                                <h3>GAME DEV INDIA & imGameDesigner</h3>
+                                <p style="color: var(--purple); margin-bottom: 0.8rem; font-weight: 700; font-size: 0.8rem; letter-spacing: 1px;">10TH PASS OUT (2023)</p>
+                                <p>Instead of the traditional academic route, I chose to dive headfirst into my true passion: crafting immersive digital worlds. I learned professional Game Design from <strong>Game Dev India</strong> and <strong>imGameDesigner.com</strong>.</p>
+                                <p style="margin-top: 1rem;">Guided by industry mentors, I transformed my raw interest into professional skills. Today, my real education comes from hands-on work with Unreal Engine, optimizing 3D block-out environments, and organizing large-scale esports events. I believe real-world experience and creative problem-solving are the ultimate qualifications.</p>
+                        </div>
+                    </div>
+                    <div class="cert-row reverse">
+                        <div class="cert-media">
+                             <img src="appointment_letter.jpg" alt="SkullSoul Appointment Letter" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/800x600/111/a855f7?text=Appointment+Letter+Missing'">
+                        </div>
+                        <div class="cert-info">
+                                <h3>SKULLSOUL INTERACTIVE</h3>
+                                <p style="color: var(--purple); margin-bottom: 0.8rem; font-weight: 700; font-size: 0.8rem; letter-spacing: 1px;">GAME DESIGNER ROLE</p>
+                                <p>Selected as a Game Designer. My role involves conceptualizing core mechanics, technical evaluation of systems, and collaborative world-building within a professional studio environment.</p>
+                                <p style="margin-top: 1rem;">Currently focused on technical design and system optimization, ensuring that every mechanic translates into a smooth and engaging player experience. This position represents my transition from student to professional creator.</p>
+                        </div>
+                    </div>
+                    <div class="cert-row">
+                        <div class="cert-media">
+                             <img src="sun_technologies_building.png" alt="Sun Technologies building exterior" class="cover" onclick="openModal(this.src)" onerror="this.src='https://placehold.co/800x600/111/a855f7?text=Image+Missing'">
+                        </div>
+                        <div class="cert-info">
+                                <h3>SUN TECHNOLOGIES</h3>
+                                <p style="color: var(--purple); margin-bottom: 0.8rem; font-weight: 700; font-size: 0.8rem; letter-spacing: 1px;">QA GAME TESTER</p>
+                                <p>Currently working as a Quality Assurance (QA) Game Tester at Sun Technologies, a premier US-based IT and gaming services company specializing in quality assurance for global gaming giants.</p>
+                                <p style="margin-top: 1rem;">Collaborating with top-tier partners like <strong>Take-Two Interactive, Jira, TestRail, Slack</strong> and other major gaming industry publishers. This role involves testing AAA titles, ensuring top-notch functionality, performance optimization, and rigorous QA verification across multiple gaming platforms.</p>
+                                <p style="margin-top: 1rem; font-size: 0.85rem; opacity: 0.8;"><strong>Partners:</strong> Sony, Microsoft, Nintendo, Take-Two Interactive, and Zynga.</p>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+
+            <!-- ===== WHAT I DO ===== -->
+            <section id="work" class="work-section">
+                <div class="work-left">
+                    <h2 class="work-heading">MY<br><span class="accent">EXPERTISE</span></h2>
+                </div>
+                <div class="work-right">
+                    <div class="accordion-item" onclick="toggleAccordion(this)">
+                        <div class="accordion-header">
+                            <h3>GAME DESIGNER</h3>
+                            <span class="accordion-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                        </div>
+                        <div class="accordion-body">
+                            <p>Creative Game Designer skilled in GDD creation, Blockout Level Design, Narrative Design, and Gameplay Mechanics, focused on creating engaging player experiences.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" onclick="toggleAccordion(this)">
+                        <div class="accordion-header">
+                            <h3>GAME TESTER</h3>
+                            <span class="accordion-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                        </div>
+                        <div class="accordion-body">
+                            <p>Worked as a Game Tester at Sun Technologies, where I tested games, performed Smoke and Ad Hoc Testing, and reported bugs using Jira and TestRail. Experienced in finding issues, checking gameplay, and making sure games work as expected.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item" onclick="toggleAccordion(this)">
+                        <div class="accordion-header">
+                            <h3>TOURNAMENT ORGANIZER</h3>
+                            <span class="accordion-icon"><i class="fa-solid fa-chevron-down"></i></span>
+                        </div>
+                        <div class="accordion-body">
+                            <p>Passionate about esports and competitive gaming, with skills in tournament planning, match coordination, player management, and event organization.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== PROJECTS ===== -->
+            <section id="projects" class="projects-section">
+
+                <div class="proj-block reveal-text">
+                    <div class="proj-head"><span class="proj-label">01</span><h2 class="proj-title">GAMES MADE USING AI</h2></div>
+                    <p class="proj-desc">Games independently created with the help of AI tools.</p>
+                    <div class="ai-grid">
+                        <a href="https://www.astrocade.com/games/gear-up-rush/01KM7Q780ZZ28DZP98T1GF1VWG" target="_blank" class="project-card">
+                            <div class="project-bg gear-bg" aria-hidden="true"></div>
+                            <div class="project-num">01</div>
+                            <div class="project-info">
+                                <div class="badge">AI GAME</div>
+                                <h3>Gear Up Rush</h3>
+                                <p>A high-octane racing experience built using AI tools for maximum fun.</p>
+                                <span class="project-link">Play Now <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+                        <a href="https://www.astrocade.com/games/bee-line-bound/01KNBWPS120TWNM37MF867WDAK" target="_blank" class="project-card">
+                            <div class="project-bg bee-bg" aria-hidden="true"></div>
+                            <div class="project-num">02</div>
+                            <div class="project-info">
+                                <div class="badge">AI GAME</div>
+                                <h3>Bee-Line Bound</h3>
+                                <p>Guide a brave bee through endless obstacles in this AI-crafted challenge.</p>
+                                <span class="project-link">Play Now <i class="fa-solid fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="proj-block reveal-text">
+                    <div class="proj-head"><span class="proj-label">02</span><h2 class="proj-title">INDIE DEVELOPER PROJECTS</h2></div>
+                    <p class="proj-desc">Ongoing and unreleased indie game projects.</p>
+                    <div class="indie-card" tabindex="0">
+                        <div class="indie-media">
+                            <img src="lota_poster.png" alt="LOTA – Lure of the Abyss poster" onclick="openModal(this.src)">
+                        </div>
+                        <div class="indie-info">
+                            <span class="indie-badge">GAME DESIGNER</span>
+                            <h3>LOTA – Lure of the Abyss</h3>
+                            <p>LOTA – Lure of the Abyss is a story-driven, semi-open-world horror game where players take on the role of a detective investigating mysterious events and uncovering dark secrets.</p>
+                            <p>The game focuses on exploration, investigation, atmospheric horror, and narrative-driven gameplay.</p>
+                            <h4 class="indie-sub">MY CONTRIBUTION</h4>
+                            <p class="indie-contrib">Worked as a Game Designer, contributing to the game's concept, core gameplay mechanics, world-building, quest design, and narrative development.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="proj-block tested-block reveal-text">
+                    <div class="proj-head"><span class="proj-label">03</span><h2 class="proj-title">GAMES I TESTED</h2></div>
+                    <p class="proj-desc">Games tested professionally during my Game Testing / QA Testing experience at Sun Technologies.</p>
+                    <div class="tested-grid">
+
+                        <!-- Atomic Godzilla: dual-image card.
+                             img.img-default = defaultImage (muted poster, visible when not hovered)
+                             img.img-hover   = hoverImage (brighter poster, fades in on hover / keyboard focus)
+                             --ratio = the poster's own width / height (1254 x 1254) -->
+                        <div class="tested-card" tabindex="0">
+                            <div class="tested-stage">
+                                <div class="tested-media" style="--ratio: 1;">
+                                    <img class="img-default" src="atomic_godzilla_default.png" alt="Atomic Godzilla poster" onclick="openModal(this.closest('.tested-card').matches(':hover') ? this.nextElementSibling.src : this.src)">
+                                    <img class="img-hover" src="atomic_godzilla_hover.png" alt="" aria-hidden="true">
+                                </div>
+                            </div>
+                            <h3>Atomic Godzilla</h3>
+                        </div>
+
+                        <!-- NBA 2K26: dual-image card (1024 x 1536). -->
+                        <div class="tested-card" tabindex="0">
+                            <div class="tested-stage">
+                                <div class="tested-media" style="--ratio: 0.6667;">
+                                    <img class="img-default" src="nba_2k26_default.png" alt="NBA 2K26 poster" onclick="openModal(this.closest('.tested-card').matches(':hover') ? this.nextElementSibling.src : this.src)">
+                                    <img class="img-hover" src="nba_2k26_hover.png" alt="" aria-hidden="true">
+                                </div>
+                            </div>
+                            <h3>NBA 2K26</h3>
+                        </div>
+
+                        <!-- WWE 2K26: dual-image card (1254 x 1254). -->
+                        <div class="tested-card" tabindex="0">
+                            <div class="tested-stage">
+                                <div class="tested-media" style="--ratio: 1;">
+                                    <img class="img-default" src="wwe_2k26_default.png" alt="WWE 2K26 poster" onclick="openModal(this.closest('.tested-card').matches(':hover') ? this.nextElementSibling.src : this.src)">
+                                    <img class="img-hover" src="wwe_2k26_hover.png" alt="" aria-hidden="true">
+                                </div>
+                            </div>
+                            <h3>WWE 2K26</h3>
+                        </div>
+
+                    </div>
+                </div>
+
+            </section>
+
+
+<!-- ===== SOFTWARE ===== -->
+            <section id="software" class="software-section">
+                <div class="sw-block">
+                    <div class="proj-head"><span class="proj-label">04</span><h2 class="proj-title">SOFTWARE &amp; TOOLS</h2></div>
+                    <div class="sw-slider" id="swSlider">
+                        <button type="button" class="sw-item" data-name="Unity" data-desc="Real-time 3D and 2D game engine." aria-label="Unity"><img src="software_unity.png" alt="Unity" draggable="false"></button>
+                        <button type="button" class="sw-item" data-name="Unreal Engine" data-desc="Real-time 3D engine for games and interactive experiences." aria-label="Unreal Engine"><img src="software_unreal.png" alt="Unreal Engine" draggable="false"></button>
+                        <button type="button" class="sw-item" data-name="TestRail" data-desc="Test case management and test run tracking." aria-label="TestRail"><img src="software_testrail.png" alt="TestRail" draggable="false"></button>
+                        <button type="button" class="sw-item" data-name="JIRA" data-desc="Issue and project tracking for teams." aria-label="JIRA"><img src="software_jira.png" alt="JIRA" draggable="false"></button>
+                        <button type="button" class="sw-item" data-name="Microsoft Excel" data-desc="Spreadsheets for data, tables and calculations." aria-label="Microsoft Excel"><img src="software_excel.png" alt="Microsoft Excel" draggable="false"></button>
+                        <button type="button" class="sw-item" data-name="Adobe Photoshop" data-desc="Image editing and graphic design software." aria-label="Adobe Photoshop"><img src="software_photoshop.png" alt="Adobe Photoshop" draggable="false"></button>
+                        <button type="button" class="sw-item" data-name="Microsoft PowerPoint" data-desc="Presentation software for building slides." aria-label="Microsoft PowerPoint"><img src="software_powerpoint.png" alt="Microsoft PowerPoint" draggable="false"></button>
+                        <button type="button" class="sw-item" data-name="Google Docs" data-desc="Online document editor for writing and sharing." aria-label="Google Docs"><img src="software_google_docs.png" alt="Google Docs" draggable="false"></button>
+                    </div>
+                    <div class="sw-info" id="swInfo">
+                        <h3 class="sw-name" id="swName">Unity</h3>
+                        <p class="sw-desc" id="swDesc">Real-time 3D and 2D game engine.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== CONTACT ===== -->
+            <section id="contact" class="contact-section">
+                <div class="orb orb-contact"></div>
+                <h2 class="contact-heading reveal-text">LET'S<br>CREATE<br><span class="accent">SOMETHING</span><br>ICONIC.</h2>
+                <div class="contact-methods reveal-text">
+                    <div class="method" onclick="copyDiscord()">
+                        <span class="method-label">DISCORD</span>
+                        <span class="method-val" id="discord-tag">technicalguruji._72721</span>
+                    </div>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhargavatarun557@gmail.com" target="_blank" class="method">
+                        <span class="method-label">EMAIL</span>
+                        <span class="method-val">bhargavatarun557@gmail.com</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Tarun Bhargava. Designed for the Future.</p>
+        </footer>
+    </div>
+
+    <script>
+        // ============ LOADER ============
+        let progress = 0;
+        const bar = document.getElementById('loaderBar');
+        const pct = document.getElementById('loaderPct');
+        const loader = document.getElementById('loader');
+        const site = document.getElementById('site');
+
+        const iv = setInterval(() => {
+            progress += Math.random() * 18;
+            if (progress >= 100) { progress = 100; clearInterval(iv); finishLoad(); }
+            bar.style.width = progress + '%';
+            pct.textContent = Math.floor(progress) + '%';
+        }, 150);
+
+        function finishLoad() {
+            setTimeout(() => {
+                gsap.to(loader, { opacity: 0, duration: 0.8, onComplete: () => { loader.style.display = 'none'; } });
+                gsap.to(site, { opacity: 1, duration: 0.8 });
+            }, 400);
+        }
+
+        // ============ LENIS ============
+        const lenis = new Lenis();
+        lenis.on('scroll', ScrollTrigger.update);
+        gsap.ticker.add((time) => lenis.raf(time * 1000));
+        gsap.ticker.lagSmoothing(0);
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Scroll Stop Detection for Golden Icons
+        let scrollTimeout;
+        window.addEventListener('scroll', () => {
+            document.body.classList.remove('is-stopped');
+            clearTimeout(scrollTimeout);
+            scrollTimeout = setTimeout(() => {
+                document.body.classList.add('is-stopped');
+            }, 150); // Becomes golden 150ms after scroll stops
+        });
+        document.body.classList.add('is-stopped'); // Initial state
+
+
+        // ============ REVEAL TEXT ============
+        document.querySelectorAll('.reveal-text').forEach((el) => {
+            gsap.from(el, {
+                scrollTrigger: { trigger: el, start: "top 90%", toggleActions: "play none none none" },
+                y: 60, opacity: 0, duration: 1, ease: "power4.out"
+            });
+        });
+
+        // ============ PRODUCT HUNT BADGE (STABLE - NO TILT) ============
+        const sheathGroups = Array.from(document.querySelectorAll(".sheen-g"));
+
+        function updateSheenCSS() {
+            sheathGroups.forEach((g, idx) => {
+                g.style.animation = `overlayAnimation${idx + 1} 5s infinite`;
+            });
+        }
+
+        updateSheenCSS();
+
+
+        // ============ PLATFORM ORBIT (About Me) ============
+        // One rotation value drives every icon each frame, so spacing stays equal and nothing jumps.
+        // Pausing is immediate; resuming ramps the speed back up. Hover is read from fixed positions while paused.
+        (function () {
+            const orbit = document.getElementById('platformOrbit');
+            if (!orbit) return;
+            const items = Array.from(orbit.querySelectorAll('.platform-item'));
+            const imgs = items.map(el => el.querySelector('img'));
+            const label = orbit.querySelector('.platform-center');
+            const nameEl = document.getElementById('platformName');
+            const N = items.length;
+            const STEP = (Math.PI * 2) / N;
+            const TOP = -Math.PI / 2;
+            const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const SPEED = reduced ? 0 : 0.22;     // radians per second, clockwise
+            const RESUME_RATE = 1.6;              // speed ramp per second after leaving the carousel
+            const BLEND_RATE = 7;                 // hover emphasis blend per second
+            const NAME_GAP = 14;
+
+            let D = 0, R = 0, box = 0, cx = 0, cy = 0, nameW = 0;
+            let phi = TOP;                        // item 0 (PC) starts at the top
+            let speedFactor = 1;
+            let orbitHover = false;
+            let focusIdx = -1;
+            let hoverIdx = -1;
+            let activeIdx = -1;
+            let swapTimer = null;
+            let lastTime = null;
+            const hb = new Array(N).fill(0);
+            const posX = new Array(N).fill(0), posY = new Array(N).fill(0), posS = new Array(N).fill(0);
+
+            function layout() {
+                D = orbit.clientWidth;
+                cx = cy = D / 2;
+                R = D * 0.38;
+                box = D * 0.5;
+                items.forEach(el => { el.style.width = box + 'px'; el.style.height = box + 'px'; });
+                nameW = label.offsetWidth;
+            }
+
+            function hitIndex(clientX, clientY) {
+                const r = orbit.getBoundingClientRect();
+                const px = clientX - r.left, py = clientY - r.top;
+                let found = -1, bestRatio = Infinity;
+                for (let i = 0; i < N; i++) {
+                    const dx = px - posX[i], dy = py - posY[i];
+                    const rad = posS[i] / 2;
+                    const ratio = Math.sqrt(dx * dx + dy * dy) / rad;
+                    if (ratio <= 1 && ratio < bestRatio) { bestRatio = ratio; found = i; }
+                }
+                return found;
+            }
+
+            function setName(text) {
+                if (nameEl.dataset.target === text) return;
+                nameEl.dataset.target = text;
+                nameEl.classList.add('is-swap');
+                clearTimeout(swapTimer);
+                swapTimer = setTimeout(() => {
+                    nameEl.textContent = text;
+                    nameW = label.offsetWidth;
+                    nameEl.classList.remove('is-swap');
+                }, 160);
+            }
+
+            function frame(now) {
+                const dt = lastTime === null ? 0 : Math.max(0, Math.min(0.1, (now - lastTime) / 1000));
+                lastTime = now;
+
+                const paused = orbitHover || focusIdx >= 0;
+                speedFactor = paused ? 0 : Math.min(1, speedFactor + RESUME_RATE * dt);
+                phi += SPEED * speedFactor * dt;
+
+                const target = focusIdx >= 0 ? focusIdx : hoverIdx;
+                let H = 0;
+                for (let i = 0; i < N; i++) {
+                    hb[i] += ((i === target ? 1 : 0) - hb[i]) * Math.min(1, BLEND_RATE * dt);
+                    H += hb[i];
+                }
+                H = Math.min(1, H);
+
+                const e = new Array(N);
+                for (let i = 0; i < N; i++) {
+                    const a = i * STEP + phi;
+                    const c = Math.cos(a - TOP);
+                    const f = c > 0 ? c * c : 0;          // 1 at top-centre, fading to 0 on the far side
+                    const em = f * (1 - H) + hb[i];       // emphasis: top icon, or the hovered/focused one
+                    e[i] = em;
+                    const x = R * Math.cos(a), y = R * Math.sin(a);
+                    posX[i] = cx + x;
+                    posY[i] = cy + y;
+                    posS[i] = D * (0.38 + 0.12 * em);
+                    items[i].style.transform =
+                        `translate(${(cx + x - box / 2).toFixed(2)}px, ${(cy + y - box / 2).toFixed(2)}px) scale(${(posS[i] / box).toFixed(4)})`;
+                    items[i].style.zIndex = String(100 + Math.round(Math.sin(a) * 50) + Math.round(em * 50));
+                    imgs[i].style.opacity = (0.5 + 0.5 * em).toFixed(3);
+                    imgs[i].style.filter =
+                        `brightness(${(0.6 + 0.55 * em).toFixed(3)}) drop-shadow(0 0 ${(12 * em).toFixed(1)}px rgba(168,85,247,${(0.55 * em).toFixed(3)}))`;
+                }
+
+                let best = 0;
+                for (let i = 1; i < N; i++) if (e[i] > e[best]) best = i;
+                if (activeIdx < 0 || e[activeIdx] < 0.3 || e[best] > e[activeIdx] + 0.2) activeIdx = best;
+                setName(items[activeIdx].dataset.name);
+                const ax = posX[activeIdx];
+                const ay = posY[activeIdx] + posS[activeIdx] / 2 + NAME_GAP;
+                label.style.transform = `translate(${(ax - nameW / 2).toFixed(1)}px, ${ay.toFixed(1)}px)`;
+
+                requestAnimationFrame(frame);
+            }
+
+            orbit.addEventListener('pointerenter', (e) => {
+                orbitHover = true;
+                speedFactor = 0;                  // stop immediately
+                hoverIdx = hitIndex(e.clientX, e.clientY);
+            });
+            orbit.addEventListener('pointermove', (e) => {
+                hoverIdx = hitIndex(e.clientX, e.clientY);
+            });
+            orbit.addEventListener('pointerleave', () => {
+                orbitHover = false;
+                hoverIdx = -1;
+            });
+            orbit.addEventListener('focusin', (e) => {
+                const i = items.indexOf(e.target.closest('.platform-item'));
+                if (i >= 0) focusIdx = i;
+            });
+            orbit.addEventListener('focusout', (e) => {
+                const i = e.relatedTarget ? items.indexOf(e.relatedTarget.closest('.platform-item')) : -1;
+                focusIdx = i;
+            });
+
+            window.addEventListener('resize', layout);
+            layout();
+            requestAnimationFrame(frame);
+        })();
+
+        // ============ SOFTWARE SLIDER ============
+        // Infinite horizontal loop: positions wrap around one full cycle, so there is no reset or jump.
+        (function () {
+            const track = document.getElementById('swSlider');
+            if (!track) return;
+            const items = Array.from(track.querySelectorAll('.sw-item'));
+            const imgs = items.map(el => el.querySelector('img'));
+            const nameEl = document.getElementById('swName');
+            const descEl = document.getElementById('swDesc');
+            const infoEl = document.getElementById('swInfo');
+            const N = items.length;
+            const SPACING = 150;                  // px between neighbouring icons
+            const LOOP = N * SPACING;             // one full cycle
+            const SIZE = 124;                     // icon box, at full emphasis
+            const MIN_SCALE = 0.774;              // ~96px for icons away from the centre
+            const DROP = 14;                      // px each step away from the centre
+            const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const SPEED = reduced ? 0 : 40;       // px per second, moving left
+            const RESUME_RATE = 1.6;
+            const BLEND_RATE = 7;
+            const CY = 84;
+
+            let W = 0, CX = 0;
+            let t = 0;                            // slider offset in px
+            let speedFactor = 1;
+            let hovering = false;
+            let focusIdx = -1;
+            let hoverIdx = -1;
+            let activeIdx = -1;
+            let swapTimer = null;
+            let lastTime = null;
+            const hb = new Array(N).fill(0);
+            const posX = new Array(N).fill(0), posY = new Array(N).fill(0), posS = new Array(N).fill(0);
+
+            function layout() {
+                W = track.clientWidth;
+                CX = W / 2;
+                items.forEach(el => { el.style.width = SIZE + 'px'; el.style.height = SIZE + 'px'; });
+            }
+
+            function hitIndex(clientX, clientY) {
+                const r = track.getBoundingClientRect();
+                const px = clientX - r.left, py = clientY - r.top;
+                let found = -1, bestRatio = Infinity;
+                for (let i = 0; i < N; i++) {
+                    const dx = px - posX[i], dy = py - posY[i];
+                    const ratio = Math.sqrt(dx * dx + dy * dy) / (posS[i] / 2);
+                    if (ratio <= 1 && ratio < bestRatio) { bestRatio = ratio; found = i; }
+                }
+                return found;
+            }
+
+            function setInfo(item) {
+                const name = item.dataset.name, desc = item.dataset.desc;
+                if (nameEl.dataset.target === name) return;
+                nameEl.dataset.target = name;
+                infoEl.classList.add('is-swap');
+                clearTimeout(swapTimer);
+                swapTimer = setTimeout(() => {
+                    nameEl.textContent = name;
+                    descEl.textContent = desc;
+                    infoEl.classList.remove('is-swap');
+                }, 180);
+            }
+
+            function frame(now) {
+                const dt = lastTime === null ? 0 : Math.max(0, Math.min(0.1, (now - lastTime) / 1000));
+                lastTime = now;
+                if (track.clientWidth !== W) layout();
+                if (W <= 0) { requestAnimationFrame(frame); return; }
+
+                const paused = hovering || focusIdx >= 0;
+                speedFactor = paused ? 0 : Math.min(1, speedFactor + RESUME_RATE * dt);
+                t += SPEED * speedFactor * dt;
+
+                const target = focusIdx >= 0 ? focusIdx : hoverIdx;
+                let H = 0;
+                for (let i = 0; i < N; i++) {
+                    hb[i] += ((i === target ? 1 : 0) - hb[i]) * Math.min(1, BLEND_RATE * dt);
+                    H += hb[i];
+                }
+                H = Math.min(1, H);
+
+                const e = new Array(N);
+                for (let i = 0; i < N; i++) {
+                    // Position in the loop, wrapped to [-LOOP/2, LOOP/2) so the cycle is seamless.
+                    let d = ((i * SPACING - t) % LOOP + LOOP) % LOOP;
+                    if (d >= LOOP / 2) d -= LOOP;
+                    const g = Math.abs(d) / SPACING;
+                    const geo = Math.max(0, 1 - g);             // 1 at the centre, 0 one step away
+                    const em = geo * (1 - H) + hb[i];           // centre icon, or the hovered one
+                    e[i] = em;
+                    posX[i] = CX + d;
+                    posY[i] = CY + DROP * Math.min(g, 2);        // stage: centre higher, sides lower
+                    posS[i] = SIZE * (MIN_SCALE + (1 - MIN_SCALE) * em);
+                    items[i].style.transform =
+                        `translate(${(posX[i] - SIZE / 2).toFixed(2)}px, ${(posY[i] - SIZE / 2).toFixed(2)}px) scale(${(posS[i] / SIZE).toFixed(4)})`;
+                    items[i].style.zIndex = String(100 + Math.round(em * 100));
+                    imgs[i].style.opacity = (0.5 + 0.5 * em).toFixed(3);
+                    imgs[i].style.filter = `brightness(${(0.6 + 0.55 * em).toFixed(3)})`;
+                    items[i].style.boxShadow = `0 0 ${(24 * em).toFixed(1)}px ${(4 * em).toFixed(1)}px rgba(168,85,247,${(0.4 * em).toFixed(3)})`;
+                }
+
+                let best = 0;
+                for (let i = 1; i < N; i++) if (e[i] > e[best]) best = i;
+                if (activeIdx < 0 || e[activeIdx] < 0.3 || e[best] > e[activeIdx] + 0.05) activeIdx = best;
+                setInfo(items[activeIdx]);
+
+                requestAnimationFrame(frame);
+            }
+
+            track.addEventListener('pointerenter', (e) => {
+                speedFactor = 0;
+                hovering = true;
+                hoverIdx = hitIndex(e.clientX, e.clientY);
+            });
+            track.addEventListener('pointermove', (e) => {
+                hoverIdx = hitIndex(e.clientX, e.clientY);
+            });
+            track.addEventListener('pointerleave', () => {
+                hovering = false;
+                hoverIdx = -1;
+            });
+            track.addEventListener('focusin', (e) => {
+                const i = items.indexOf(e.target.closest('.sw-item'));
+                if (i >= 0) focusIdx = i;
+            });
+            track.addEventListener('focusout', (e) => {
+                focusIdx = e.relatedTarget ? items.indexOf(e.relatedTarget.closest('.sw-item')) : -1;
+            });
+
+            window.addEventListener('resize', layout);
+            layout();
+            requestAnimationFrame(frame);
+        })();
+
+        // ============ SCRAMBLE EFFECT ============
+        const words = ["Game Designer", "Game Tester"];
+        let wi = 0;
+        const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
+        const scrambleEl = document.getElementById('scrambleText');
+
+        // Keeps each profession title on one line: scales the font size down only when the word is wider than the hero text column.
+        let currentTarget = words[0];
+        function fitScramble(target) {
+            // Space left in the hero row after the name column, the gap and the section padding.
+            const sec = scrambleEl.closest('.hero-section');
+            const heroLeft = sec.querySelector('.hero-left');
+            const sc = getComputedStyle(sec);
+            const inner = sec.clientWidth - parseFloat(sc.paddingLeft) - parseFloat(sc.paddingRight);
+            const avail = inner - heroLeft.getBoundingClientRect().width - (parseFloat(sc.columnGap) || 0);
+            scrambleEl.style.fontSize = '';
+            const baseSize = parseFloat(getComputedStyle(scrambleEl).fontSize);
+            scrambleEl.style.fontSize = baseSize + 'px';
+            const prev = scrambleEl.textContent;
+            scrambleEl.textContent = target;
+            const range = document.createRange();
+            range.selectNodeContents(scrambleEl);
+            const textW = range.getBoundingClientRect().width;
+            scrambleEl.textContent = prev;
+            if (avail > 0 && textW > avail) {
+                scrambleEl.style.fontSize = (baseSize * (avail * 0.98) / textW) + 'px';
+            }
+        }
+        window.addEventListener('resize', () => fitScramble(currentTarget));
+
+        function scrambleTo(target) {
+            currentTarget = target;
+            fitScramble(target);
+            let iter = 0;
+            const interval = setInterval(() => {
+                scrambleEl.textContent = target.split("").map((c, i) =>
+                    i < iter ? c : chars[Math.floor(Math.random() * chars.length)]
+                ).join("");
+                if (iter >= target.length) clearInterval(interval);
+                iter += 0.5;
+            }, 30);
+        }
+
+        setInterval(() => {
+            wi = (wi + 1) % words.length;
+            scrambleTo(words[wi]);
+        }, 2500);
+
+        // ============ ACCORDION ============
+        function toggleAccordion(el) {
+            const isOpen = el.classList.contains('open');
+            document.querySelectorAll('.accordion-item').forEach(a => a.classList.remove('open'));
+            if (!isOpen) el.classList.add('open');
+        }
+
+        // ============ CURSOR ============
+        const cursor = document.getElementById('cursor');
+        const cursorBlur = document.getElementById('cursor-blur');
+        document.addEventListener('mousemove', (e) => {
+            gsap.to(cursor, { x: e.clientX, y: e.clientY, duration: 0.1 });
+            gsap.to(cursorBlur, { x: e.clientX, y: e.clientY, duration: 0.5 });
+        });
+
+        // ============ DISCORD COPY ============
+        function copyDiscord(e) {
+            const id = 'technicalguruji._72721';
+            navigator.clipboard.writeText(id).then(() => {
+                // Section text feedback (if exists/clicked from contact)
+                const textEl = document.getElementById('discord-tag');
+                if(textEl) {
+                    textEl.textContent = 'COPIED!'; textEl.style.color = '#a855f7';
+                    setTimeout(() => { textEl.textContent = id; textEl.style.color = ''; }, 2000);
+                }
+
+                // Floating Toast feedback
+                const toast = document.getElementById('copyToast');
+                if(e && e.currentTarget) {
+                    const rect = e.currentTarget.getBoundingClientRect();
+                    toast.style.top = (rect.top + (rect.height / 2) - 16) + 'px';
+                }
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), 2000);
+            });
+        }
+
+
+        // ============ HIDE SPLINE WATERMARK ============
+        setInterval(() => {
+            document.querySelectorAll('spline-viewer').forEach(v => {
+                if (v && v.shadowRoot) {
+                    const logo = v.shadowRoot.querySelector('#logo');
+                    if (logo) logo.style.display = 'none';
+                }
+            });
+        }, 100);
+
+
+    </script>
+        <div id="imageModal" class="image-modal">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImg">
+        </div>
+
+        <script>
+            function openModal(src) {
+                const modal = document.getElementById('imageModal');
+                const modalImg = document.getElementById('modalImg');
+                modal.style.display = "flex";
+                modalImg.src = src;
+                gsap.from(modalImg, { scale: 0.8, opacity: 0, duration: 0.3 });
+            }
+            function closeModal() {
+                const modal = document.getElementById('imageModal');
+                gsap.to(modal, { opacity: 0, duration: 0.2, onComplete: () => {
+                    modal.style.display = "none";
+                    modal.style.opacity = 1;
+                }});
+            }
+            // Close on background click
+            document.getElementById('imageModal').onclick = function(e) {
+                if (e.target === this) closeModal();
+            };
+        </script>
+    </body>
+</html>
